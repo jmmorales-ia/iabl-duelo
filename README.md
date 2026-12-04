@@ -127,7 +127,7 @@ python3 -m unittest discover -s tests -v
 El paquete de ejemplo es ilustrativo, no un duelo real. El `--dry-run` prepara la petición sin
 contactar con OpenAI. `check` también funciona sin conexión y sale con código 1 si no hay API key.
 
-La integración continua ejecuta los tests sin conexión en Python 3.9, 3.12 y 3.14, sin credenciales.
+La integración continua ejecuta los tests sin conexión en Python 3.12, 3.13 y 3.14, sin credenciales.
 
 ## Créditos y licencia
 
