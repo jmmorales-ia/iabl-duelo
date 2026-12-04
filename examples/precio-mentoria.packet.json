@@ -1,0 +1,21 @@
+{
+  "task": "¿Subo el precio de mi mentoría de IA de 500 € a 700 € al mes? Dame una recomendación práctica y qué datos debería recoger antes de aplicarla.",
+  "answer": "Prueba los 700 € con clientes nuevos antes de subírselo a los actuales. Con el mismo coste por cliente y sin problemas de capacidad, si conservas más de 5/7 (un 71,4 %) de los clientes, la facturación mensual bruta es mayor que a 500 €. Ese cálculo es un umbral de facturación, no una predicción de retención ni una prueba de que vaya a subir el beneficio. Durante un piloto pequeño, mide leads cualificados, tasa de cierre, bajas, coste de entrega y resultados de los mentorados. Si el piloto respalda el precio más alto, plantea una transición bien comunicada para los clientes actuales. No fijes fecha de lanzamiento hasta tener datos suficientes para decidir.",
+  "round": 1,
+  "history": [],
+  "context": "Modo: --precio. Ejemplo ilustrativo sin conexión. No incluye datos reales de clientes, ninguna crítica real de un modelo ni una recomendación de negocio verificada. El precio es por mentorado y mes. Se desconocen el número actual de clientes, el coste de captación, la demanda, la capacidad, la retención y la disposición a pagar.",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Probar los 700 € con clientes nuevos antes de cambiar el precio a los actuales es un primer paso razonable, dado que faltan datos de demanda y retención."
+    },
+    {
+      "id": "C2",
+      "text": "En el mismo periodo, la facturación bruta a 700 € es mayor que a 500 € si el número de clientes que pagan se mantiene por encima de 5/7 del inicial, suponiendo que todos pagan el precio completo."
+    },
+    {
+      "id": "C3",
+      "text": "El umbral de facturación por sí solo no permite saber si la subida mejorará el beneficio o los resultados de los mentorados."
+    }
+  ]
+}

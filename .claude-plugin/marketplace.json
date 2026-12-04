@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "iabl-duelo",
+  "description": "Duelo IA de IA Business Lab para Claude Code",
+  "owner": {
+    "name": "Jose Manuel Morales (IA Business Lab)"
+  },
+  "plugins": [
+    {
+      "name": "iabl-duelo",
+      "description": "Pon a prueba la respuesta de Claude con un crítico real de OpenAI y mira qué mantiene, corrige, descarta o deja sin resolver.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/jmmorales-ia/iabl-duelo"
+    }
+  ]
+}

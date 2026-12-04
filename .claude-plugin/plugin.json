@@ -1,0 +1,12 @@
+{
+  "name": "iabl-duelo",
+  "description": "Duelo IA (IA Business Lab): Claude defiende y corrige su respuesta frente a un crítico real de OpenAI, con hasta tres rondas, modos para oferta, precio, copy, propuesta y diagnóstico, y un registro visible de afirmaciones.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jose Manuel Morales (IA Business Lab)"
+  },
+  "homepage": "https://github.com/jmmorales-ia/iabl-duelo",
+  "repository": "https://github.com/jmmorales-ia/iabl-duelo",
+  "license": "MIT",
+  "keywords": ["claude-code", "openai", "debate", "critica", "duelo", "ia-business-lab", "espanol"]
+}
